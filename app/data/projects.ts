@@ -552,8 +552,8 @@ export const projects: Project[] = [
     description:
       "Proud to share that team CodeStormers won 1st Place at Evergent's internal hackathon. As Team Lead I built most of the core logic, led the pitch and guided an amazing crew to deliver WebGenius-AI — an AI-powered test automation platform combining LLMs + Computer Vision.",
     role: "Team Lead · Core Engineering & Pitch",
-    year: "2024",
-    period: "Evergent Internal Hackathon · 2024",
+    year: "AI Hackathon",
+    period: "Evergent Internal Hackathon",
     client: "Internal · Evergent",
     company: "Evergent Technologies Private Limited",
     location: "Hyderabad, India",

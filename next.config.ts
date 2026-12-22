@@ -1,7 +1,7 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+export default {
+  output: "export",
+  trailingSlash: true,
+  devIndicators: false,
+  images: { unoptimized: true },
+  experimental: { cpus: 3 },
 };
-
-export default nextConfig;

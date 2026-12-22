@@ -1,0 +1,127 @@
+.cold{position:fixed;inset:0;z-index:9999;background:#020203;display:grid;place-items:center;animation:cut .48s 2.72s forwards;overflow:hidden}
+.coldCity,.oath,.welcome{position:absolute}
+.coldCity{inset:0;background:linear-gradient(#02030588,#020305c9),url(/gotham.webp) 68% center/cover;animation:aperture 3.2s both}
+.cold button{position:absolute;bottom:5%;right:6%;display:flex;gap:14px;align-items:center}
+.oath,.welcome{text-align:center;font:bold clamp(.7rem,1.2vw,1.2rem) Body;text-transform:uppercase;letter-spacing:.28em}
+.oath{animation:oath 1.35s both}
+.welcome{animation:focusIn 1.46s 1.15s both;letter-spacing:.5em}
+.welcome img{width:clamp(68px,8vw,140px);display:block;margin:0 auto 3vh}
+.welcome strong{display:block;font:normal min(22vw,30svh)/1 Title;margin-top:2vh;letter-spacing:.01em}
+.welcome span{color:var(--red)}
+@keyframes aperture{from{clip-path:inset(50% 0);transform:scale(1.3)}40%{clip-path:inset(14% 0)}to{clip-path:inset(0)}}
+@keyframes oath{0%,100%{opacity:0}24%,80%{opacity:1}to{transform:scale(1.08)}}
+@keyframes focusIn{from{opacity:0;filter:blur(10px);transform:scale(.78)}33%{opacity:1;filter:none}to{transform:scale(1.05)}}
+@keyframes cut{to{clip-path:inset(50% 0);visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.cold{display:none}}
+html:has(:target) .cold{display:none}
+.strip,.dispatch{position:relative;isolation:isolate}
+.screen{position:relative;min-height:100svh;overflow:hidden;padding:clamp(82px,12svh,140px) var(--pad) 5svh;display:flex;flex-direction:column;gap:4svh}
+.strip h2{margin:0;font-size:min(9vw,12svh)}
+.nightMap{position:absolute;inset:0;z-index:-2;background:url(/gotham.webp) 72% center/cover}
+#gotham .screen{justify-content:space-between;padding-top:20svh;background:linear-gradient(100deg,#020204ca,transparent 85%),linear-gradient(transparent 48%,#020305eb)}
+.mapTitle h2{font-size:min(14vw,18svh);margin:3vh 0}
+.mapTitle p{max-width:400px;color:#eee;text-shadow:0 1px 6px black}
+.route{position:relative;height:36svh}
+.route > svg:first-child{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 5px red)}
+.mapPin{position:absolute;display:flex;align-items:center;gap:10px;font-weight:bold;background:#09090bee;border:1px solid #ffffff40;padding:14px;transform:translateY(-50%)}
+.mapPin:before{content:"";width:10px;height:10px;background:var(--red);border-radius:50%;box-shadow:0 0 15px red}
+.pin0{left:5%;top:68%}.pin1{left:35%;top:24%}.pin2{left:65%;top:76%}
+.caseTop,.controls,.indexTabs,.fileCaption h3{display:flex;align-items:center;justify-content:space-between}
+.controls{gap:1.6vw;font:14px monospace}
+.controls button,.copyMail{border-radius:50%;width:46px;height:46px;display:inline-grid;place-items:center;border:1px solid #fff6}
+.controls button:disabled{opacity:.25;cursor:default}
+.carousel,.records{display:grid;justify-items:center;align-items:center;gap:3rem;perspective:1300px}
+.poster,.recordArt{position:relative;overflow:hidden;isolation:isolate}
+.poster{width:min(85vw,570px);aspect-ratio:1;display:flex;align-items:flex-end;border:1px solid #ffffff33;background:black}
+.still{position:absolute;inset:-2%;z-index:-2;background:url(/files.webp) 0 0/300% 300%;transition:transform .7s}
+.poster:hover .still{transform:scale(1.08)}
+.poster:after,.recordArt:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 24%,#02020444 42%,#050507fa 96%);z-index:-1}
+.fileCaption{width:100%;padding:7%;color:#ddd;font-size:clamp(.78rem,1vw,1rem)}
+.fileType,.indexTabs button{font:bold clamp(.65rem,.87vw,.91rem) Body;letter-spacing:.1em;text-transform:uppercase}
+.fileType{color:#ff6268}
+.fileCaption h3,.recordText h3,dialog h3{font:normal clamp(2.25rem,min(5vw,7svh),6rem)/1.06 Title;text-transform:uppercase;color:white;margin:1rem 0}
+.fileCaption svg{width:1em;height:1em;color:var(--red)}
+.indexTabs{justify-content:center;gap:2vw}
+.indexTabs button{border-top:2px solid #ffffff30;padding:1em .3em;color:#aaa}
+.indexTabs button[aria-current=true],.indexTabs button:hover{border-color:var(--red);color:white}
+#samsung-role{max-width:min(90vw,620px);background:#111113;color:white;border:1px solid #ffffff33;padding:5vw}
+#samsung-role::backdrop{background:#000d}
+#samsung-role button{float:right}
+#samsung-role a{color:#ff7278}
+#experience.strip,#contact.dispatch{background:#060608;perspective:none}
+.record{width:100%;display:grid;grid-template-columns:44% 1fr;gap:6vw;align-items:center;background:#060608}
+.recordArt{width:min(100%,57svh);aspect-ratio:1;display:grid;align-items:flex-end}
+.stamp{font:normal min(15vw,23svh)/1 Title;color:#ff333b;mix-blend-mode:screen;text-align:center}
+.recordText{max-width:58ch}
+.recordText p{font-size:clamp(.93rem,1.17vw,1.28rem);line-height:1.55}
+.dispatch{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:15svh var(--pad) 5svh;overflow:hidden}
+.beacon{position:absolute;z-index:-2;width:max(100vw,205svh);aspect-ratio:1832/859;right:0;top:50%;transform:translateY(-50%);background:url(/beacon.webp) center/cover;mask-image:linear-gradient(transparent,#000 16% 79%,transparent)}
+.beam{position:absolute;top:34%;left:69%;width:60%;height:90%;transform:translate(-100%,-50%) rotate(22deg);filter:blur(8px);transform-origin:right center;background:linear-gradient(90deg,transparent,#f8333e44 40%,#fff6e3cc);clip-path:polygon(0 0,100% 24%,100% 76%,0 100%);mix-blend-mode:screen}
+.dispatch:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#030305ec 0%,#050506a6 33%,transparent 66%)}
+.message h2{margin:3vh 0;font-size:min(16vw,20svh);line-height:.96}
+.message b{display:block;width:fit-content;font:inherit}
+.copyMail{vertical-align:middle;margin-left:15px;position:relative}
+.copyMail span{position:absolute;left:110%;white-space:nowrap}
+.dispatch footer{margin-top:auto;padding-top:3vh}
+.message{margin-bottom:6vh}
+@media(max-width:760px){
+.strip h2{font-size:min(14vw,10svh)}
+.mapTitle h2{font-size:18vw}
+#gotham .screen{padding-top:17svh}
+.mapTitle p{font-size:.95rem;max-width:290px}
+.route{height:42svh}
+.pin0{top:12%;left:0}.pin1{top:45%;left:22%}.pin2{top:78%;left:auto;right:0}
+.route > svg:first-child{transform:rotate(55deg) scale(.8)}
+.mapPin{font-size:.84rem}
+.caseTop{flex-wrap:wrap;gap:2vh}
+.controls{width:100%;font-size:.85rem}
+.controls button{width:37px;height:37px}
+.indexTabs{flex-wrap:wrap;gap:4px 10px}
+.indexTabs button{font-size:.63rem;padding:.7em 0}
+.record{display:block}
+.recordArt{width:100%;height:22svh;aspect-ratio:auto}
+.recordArt .still{inset:auto -2%;top:50%;translate:0 -50%;aspect-ratio:1}
+.stamp{font-size:17svh;text-align:left}
+.recordText h3{font-size:9vw;margin:.55rem 0}
+.recordText p{font-size:clamp(.82rem,1.8svh,1rem);margin:.6em 0;line-height:1.45}
+.recordText .kicker,.mapTitle .kicker{font-size:.7rem}
+.recordText strong{font-size:.9rem}
+.beacon{width:175vw;top:21%;right:-24vw}
+.dispatch{padding-top:35svh}
+.message h2{font-size:min(27vw,17svh)}
+.copyMail{width:38px;height:38px;margin-left:8px}
+.copyMail span{left:auto;right:0;top:105%}
+.dispatch footer{font-size:.65rem}
+}
+@media(prefers-reduced-motion:no-preference) and (min-height:620px){
+#gotham{height:188svh}
+.nightMap{width:max(135vw,220svh);background-position:50%}
+#archive{height:415svh}
+#experience.strip{height:260svh}
+.screen{position:sticky;top:0;height:100svh;gap:2vh}
+.records,.carousel{flex:1;position:relative;min-height:0}
+.poster,.record{position:absolute}
+.poster{width:min(54vw,57svh)}
+.record{height:100%}
+@media(max-width:760px){
+.poster{width:min(76vw,50svh)}
+.nightMap{width:160vw;background-position:68%}
+.record{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:1vh}
+.recordArt{flex:0 1 21svh;min-height:5vh}
+.recordText{flex:none}
+}
+}
+@media(prefers-reduced-motion:reduce),(max-height:619px){
+.controls,.indexTabs{display:none}
+.record{height:auto}
+.route{min-height:200px}
+}
+.strip,.dispatch{scroll-margin-top:-60px}
+.message h2 b{font:inherit;letter-spacing:inherit}
+.dispatch .actions{flex-wrap:wrap}
+.beacon{filter:drop-shadow(0 0 18px #ffffff10)}
+.beam{mask-image:linear-gradient(transparent 0%,#000 32% 68%,transparent 100%)}
+@media(min-width:761px) and (max-aspect-ratio:6/5){.beacon{right:-22vw}}
+@media(min-width:761px) and (max-width:1050px){.indexTabs{gap:1vw}.indexTabs button{font-size:.6rem}}
+.mapPin > svg{flex:none;color:#ff5358}
+#gotham .screen:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,#02020499,transparent 78%)}
