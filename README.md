@@ -1,7 +1,7 @@
 # Hafeez Shaik
 Next.js and TypeScript static portfolio. Use Node 24 and npm ci, then npm run dev. Run npm run build and deploy the out directory to a static host with directory index support. For a local production preview use npx serve out.
 
-Edit app/page.tsx for the homepage and app/data/projects.ts for case studies. Keep the six client projects before the two personal stories. Replace public/Hafeez-Shaik.pdf to update the downloadable resume. If moving domains set NEXT_PUBLIC_SITE_URL without a trailing slash before building and update app/robots.txt. The default canonical domain is hafeezsh.vercel.app.
+Edit app/page.tsx for the homepage and app/data/projects.ts for case studies. Keep the six client projects before the two personal stories. Replace public/Shaik-Hafeez-CV.pdf to update the downloadable resume. If moving domains set NEXT_PUBLIC_SITE_URL without a trailing slash before building and update app/robots.txt. The default canonical domain is hafeezsh.vercel.app.
 
 The hero art is an original AI-generated illustration. Manrope and Anton licenses are under public. Three.js projection, GSAP ScrollTrigger and synthesized ambience are local. Sound starts only on interaction. Reduced motion preferences disable movement.
 

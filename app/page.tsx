@@ -17,7 +17,7 @@ import Sequence from "./Sequence";
 import { projects } from "./data/projects";
 const email = "itshafiz.me@gmail.com";
 const resume = (
-  <a className="resume" href="/Hafeez-Shaik.pdf" download>
+  <a className="resume" href="/Shaik-Hafeez-CV.pdf" download="Shaik Hafeez CV.pdf">
     <Download size={18} />
     Résumé
   </a>
