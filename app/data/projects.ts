@@ -667,7 +667,7 @@ export const projects: Project[] = [
     tagline:
       "I'm not just a developer. At Evergent I invested deeply in culture — organizing Fun Fridays, serving on multiple committees and co-running the Evergent Premier League tournaments.",
     description:
-      "Beyond shipping product, I actively contributed to Evergent's culture: organizing Fun Fridays, serving on Sports/Fun/Cricket committees and co-running EPL (Evergent Premier League) tournaments in 2024 & 2025 — including live commentary.",
+      "Beyond shipping product, I actively contributed to Evergent's culture: organizing Fun Fridays, serving on Sports/Fun/Cricket committees and co-running EPL (Evergent Premier League) tournaments in 2023 & 2024 — including live commentary.",
     role: "Culture & Community Contributor",
     year: "2022 — 2025",
     period: "Apr 2022 — Aug 2024 · Ongoing community",
@@ -717,9 +717,9 @@ export const projects: Project[] = [
           "Active member of the Cricket Committee — organizing matches, managing logistics and keeping the cricket culture alive.",
       },
       {
-        title: "EPL 2024 & 2025 co-host",
+        title: "EPL 2023 & 2024 co-host",
         desc:
-          "Played a role in planning and hosting the Evergent Premier League (EPL) tournaments in 2024 and 2025.",
+          "Played a role in planning and hosting the Evergent Premier League (EPL) tournaments in 2023 and 2024.",
       },
       {
         title: "Live commentary",
@@ -731,21 +731,21 @@ export const projects: Project[] = [
     contributions: [
       "Organized multiple successful Fun Friday events that brought teams together.",
       "Member of the Sports Committee, Fun Committee and Cricket Committee at Evergent.",
-      "Played a key role in planning and hosting the Evergent Premier League (EPL) tournaments in 2024 & 2025.",
+      "Played a key role in planning and hosting the Evergent Premier League (EPL) tournaments in 2023 & 2024.",
       "Delivered live commentary during EPL matches — bringing energy, storytelling and community to the games.",
       "Helped shape an office culture where people wanted to show up, connect and belong.",
     ],
     stackLabel: "Roles I wore",
     stack: [
       { group: "Committees", items: ["Sports", "Fun", "Cricket"] },
-      { group: "Events", items: ["Fun Friday", "EPL 2024", "EPL 2025"] },
+      { group: "Events", items: ["Fun Friday", "EPL 2023", "EPL 2024"] },
       { group: "On the mic", items: ["Live Commentary", "Hosting", "Storytelling"] },
       { group: "Soft skills", items: ["Team Building", "Event Planning", "Leadership"] },
     ],
     impact: [
       { label: "Fun Fridays", value: "Multiple", note: "Team-bonding events hosted" },
       { label: "Committees", value: "3", note: "Sports · Fun · Cricket" },
-      { label: "EPL Editions", value: "2024 & 2025", note: "Co-hosted tournaments" },
+      { label: "EPL Editions", value: "2023 & 2024", note: "Co-hosted tournaments" },
       { label: "On mic", value: "Live", note: "EPL commentary" },
     ],
     timelineLabel: "Across the years",
@@ -753,8 +753,8 @@ export const projects: Project[] = [
       { phase: "2022 — joined", desc: "Started at Evergent as a Full-Stack Developer." },
       { phase: "Fun Fridays", desc: "Began organizing Fun Friday events across teams." },
       { phase: "Committees", desc: "Joined the Sports, Fun and Cricket committees." },
-      { phase: "EPL 2024", desc: "Co-hosted the first Evergent Premier League and did live commentary." },
-      { phase: "EPL 2025", desc: "Returned for EPL 2025 — planning, hosting and on the mic again." },
+      { phase: "EPL 2023", desc: "Co-hosted the first Evergent Premier League and did live commentary." },
+      { phase: "EPL 2024", desc: "Returned for EPL 2024 — planning, hosting and on the mic again." },
     ],
     galleryTitle: "Moments from the office",
     gallery: [

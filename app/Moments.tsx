@@ -9,7 +9,7 @@ const prints=[
  ["webgenius-ai/trophy","First place","After our demo, the jury picked WebGenius-AI as the winner."],
  ["webgenius-ai/pitch","Certificate & prize","The keepsakes from our AI hackathon win."],
  ["evergent-culture/fun-friday","Fun Friday","I traded my editor for a mic to host team events at Evergent."],
- ["evergent-culture/epl","Match day","I helped organize the Evergent Premier League in 2024 and 2025."],
+ ["evergent-culture/epl","Match day","I helped organize the Evergent Premier League in 2023 and 2024."],
  ["evergent-culture/commentary","Live commentary","Once the players took the field, I called the action live."]
 ]
 const src=(i:number)=>"/case-studies/"+prints[i][0]+".jpg"

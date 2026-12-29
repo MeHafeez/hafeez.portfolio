@@ -138,7 +138,7 @@ export default function Home() {
                 <small>
                   {i ? <Mic /> : <Trophy />}
                   {i
-                    ? "Evergent Premier League · 2024 & 2025"
+                    ? "Evergent Premier League · 2023 & 2024"
                     : "First place · Evergent AI Hackathon"}
                 </small>
                 <h3>{i ? "Behind the mic" : "WebGenius-AI"}</h3>
