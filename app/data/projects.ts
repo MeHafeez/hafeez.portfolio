@@ -670,7 +670,7 @@ export const projects: Project[] = [
       "Beyond shipping product, I actively contributed to Evergent's culture: organizing Fun Fridays, serving on Sports/Fun/Cricket committees and co-running EPL (Evergent Premier League) tournaments in 2023 & 2024 — including live commentary.",
     role: "Culture & Community Contributor",
     year: "2022 — 2025",
-    period: "Apr 2022 — Aug 2024 · Ongoing community",
+    period: "Apr 2022 — Jul 2025 · Ongoing community",
     client: "Internal · Evergent",
     company: "Evergent Technologies Private Limited",
     location: "Hyderabad, India",
