@@ -28,7 +28,7 @@ const socials = (
       <Github />
     </a>
     <a
-      href="https://www.linkedin.com/in/shaik-hafeez-16a26321b/"
+      href="https://www.linkedin.com/in/its-hafeez-me/"
       aria-label="LinkedIn"
     >
       <Linkedin />
